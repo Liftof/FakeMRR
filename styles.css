@@ -719,6 +719,24 @@ footer a:hover {
     opacity: 0.8;
 }
 
+.footer-credits,
+.footer-credits .piboum {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.footer-credits .piboum {
+    gap: 0.3rem;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.footer-credits strong {
+    color: var(--text-main);
+}
+
 /* Responsive Design */
 @media (max-width: 1200px) {
     body {
