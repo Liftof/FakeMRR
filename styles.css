@@ -750,6 +750,7 @@ footer a:hover {
     }
 
     .main-content {
+        min-width: 0;
         max-width: 100%;
     }
 }
@@ -1075,6 +1076,18 @@ footer a:hover {
 .follow-btn:hover {
     background: #1A91DA;
     transform: scale(1.02);
+}
+
+/* Keep the footer links clear of the fixed support card on narrow screens. */
+@media (max-width: 900px) {
+    footer {
+        padding-bottom: calc(9rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    .footer-credits {
+        scroll-margin-bottom: 9rem;
+        flex-wrap: wrap;
+    }
 }
 
 @media (max-width: 768px) {
