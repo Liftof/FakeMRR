@@ -111,6 +111,7 @@ body {
 
 /* Main Content */
 .main-content {
+    min-width: 0;
     max-width: 960px;
     width: 100%;
     margin: 0 auto;
@@ -283,7 +284,7 @@ header {
 .table-container {
     background: var(--bg-surface);
     border-radius: 12px;
-    overflow: hidden;
+    overflow-x: auto;
     box-shadow: var(--shadow-sm);
 }
 
@@ -750,7 +751,6 @@ footer a:hover {
     }
 
     .main-content {
-        min-width: 0;
         max-width: 100%;
     }
 }
@@ -837,7 +837,6 @@ footer a:hover {
     }
 
     .table-container {
-        overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         margin: 0 -0.5rem;
         border-radius: 8px;
